@@ -248,6 +248,7 @@ Useful software or links that help with certain problems
 - [Listing Photo Resizer](https://www.october-ai.com/tools/listing-photo-resizer) - Free browser tool that resizes a batch of photos to the sizes Airbnb, Zillow, the MLS and other listing sites ask for; nothing is uploaded and no signup.
 - [Louppe](https://louppe.eu/) - Free, open-source Mac app for culling photos and video from folders and memory cards, checking focus at 100%, and copying the selected originals.
 - [Mixkit](https://mixkit.co) - High-quality stock videos that are completely free..
+- [Photography calculators (CAPTD)](https://www.captd.app/tools) - Free browser tools for photographers: depth of field, hyperfocal distance, ND filter exposure, golden hour and Milky Way planning. No sign-up.
 - [PixLasso](https://pixlasso.com) - Browser extension for Chrome and Edge that saves the images on a page at the largest size it can find, in one ZIP, and converts WebP to JPG or PNG. Free up to 30 images per batch.
 - [Remove.bg](https://www.remove.bg/) - Remove Image Background.
 - [TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover) - Remove image backgrounds fully in the browser, no signup, photos never uploaded.
