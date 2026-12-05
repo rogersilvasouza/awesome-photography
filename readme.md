@@ -249,6 +249,7 @@ Useful software or links that help with certain problems
 - [Louppe](https://louppe.eu/) - Free, open-source Mac app for culling photos and video from folders and memory cards, checking focus at 100%, and copying the selected originals.
 - [Mixkit](https://mixkit.co) - High-quality stock videos that are completely free..
 - [Photography calculators (CAPTD)](https://www.captd.app/tools) - Free browser tools for photographers: depth of field, hyperfocal distance, ND filter exposure, golden hour and Milky Way planning. No sign-up.
+- [Print Size Check](https://kit.chcbz.net/print-size-check/) - Free browser tool that compares effective PPI, centered crop and borders for a photo at standard print sizes or a custom mat opening. No image upload or sign-up.
 - [PixLasso](https://pixlasso.com) - Browser extension for Chrome and Edge that saves the images on a page at the largest size it can find, in one ZIP, and converts WebP to JPG or PNG. Free up to 30 images per batch.
 - [Remove.bg](https://www.remove.bg/) - Remove Image Background.
 - [TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover) - Remove image backgrounds fully in the browser, no signup, photos never uploaded.
