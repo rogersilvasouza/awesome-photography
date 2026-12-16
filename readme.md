@@ -259,6 +259,7 @@ Useful software or links that help with certain problems
 - [Pexels](https://www.pexels.com/) - The best free stock photos & videos shared by talented creators.
 - [Prisma](https://prisma-ai.com/) - AI that turns your photos into artwork in seconds.
 - [Unsplash](https://unsplash.com/images) - 1,000,000+ Free Images.
+- [VideoToLive](https://videotolive.app) - Free browser tool that converts video to iPhone Live Photos and Android Motion Photos locally, with no upload or watermark.
 - [Smart Upscaler](https://icons8.com/upscaler) - Use ML to improve and enlarge images for free.
 - [Lets Enhance IO](https://letsenhance.io) - Powerful AI to increase image resolution without quality loss.
 - [Pichance](https://pichance.com) - Instantly transform your images using our AI tools.
