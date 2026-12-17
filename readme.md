@@ -266,6 +266,7 @@ Useful software or links that help with certain problems
 - [Upscalepics](https://upscalepics.com) - Upscale And Enhance Your Images.
 - [Enhance.Place](https://enhance.place/) - Free online 2× or 4× AI photo enhancement for one JPG, PNG or WebP image at a time with no login; an optional Windows app upscales photos and videos locally (its exports need a subscription).
 - [Unblur Image](https://unblurimage.io/) - Online AI photo deblur tool for motion blur and missed focus; free daily 1K export with no sign-up, plus optional paid 2K/4K HD output.
+- [Astro exposure calculator (HueGauge)](https://www.huegauge.com/tools/photography-optics/astro-500-npf-rule) - Free browser tool that gives the longest shutter time before stars trail, using the NPF rule with the 500 rule next to it. No sign-up.
 
 ## Recommendations
 
