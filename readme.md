@@ -268,6 +268,7 @@ Useful software or links that help with certain problems
 - [Enhance.Place](https://enhance.place/) - Free online 2× or 4× AI photo enhancement for one JPG, PNG or WebP image at a time with no login; an optional Windows app upscales photos and videos locally (its exports need a subscription).
 - [Unblur Image](https://unblurimage.io/) - Online AI photo deblur tool for motion blur and missed focus; free daily 1K export with no sign-up, plus optional paid 2K/4K HD output.
 - [Astro exposure calculator (HueGauge)](https://www.huegauge.com/tools/photography-optics/astro-500-npf-rule) - Free browser tool that gives the longest shutter time before stars trail, using the NPF rule with the 500 rule next to it. No sign-up.
+- [Short-Form Safe-Zone & Framing Checker (SpokesX)](https://www.spokesx.com/tools/short-form-video-specs-checker) - Free browser tool for hybrid photo/video creators to preview 9:16, 4:5, 1:1, and 16:9 crop framing and TikTok, Reels, and Shorts UI overlay safe zones before exporting vertical reels or slideshows. No file upload or sign-up.
 
 ## Recommendations
 
