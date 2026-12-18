@@ -253,6 +253,7 @@ Useful software or links that help with certain problems
 - [Print Size Check](https://kit.chcbz.net/print-size-check/) - Free browser tool that compares effective PPI, centered crop and borders for a photo at standard print sizes or a custom mat opening. No image upload or sign-up.
 - [PixLasso](https://pixlasso.com) - Browser extension for Chrome and Edge that saves the images on a page at the largest size it can find, in one ZIP, and converts WebP to JPG or PNG. Free up to 30 images per batch.
 - [Remove.bg](https://www.remove.bg/) - Remove Image Background.
+- [Solar eclipse of 2 August 2027](https://sternzeichenrechner.de/sonnenfinsternis-2027) - Start, maximum, end and coverage of the partial eclipse for 60 towns in Germany, Austria and Switzerland, with safety notes and a CSV file. Page in German, no sign-up.
 - [TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover) - Remove image backgrounds fully in the browser, no signup, photos never uploaded.
 - [TinyTools Background Blur](https://tomaserben.com/free-tools/background-blur) - Blur photo backgrounds fully in the browser, no signup, portraits stay sharp.
 - [Pingo](https://css-ig.net/pingo) - A fast image optimizer for web.
