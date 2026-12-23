@@ -238,6 +238,7 @@ Courses and workshops with successful professionals on specific or general knowl
 Useful software or links that help with certain problems
 
 - [Adobe Digital Negative Converter](https://helpx.adobe.com/photoshop/digital-negative.html) - Adobe DNG Converter makes it possible to easily convert camera-specific raw files, from supported cameras to the more universal DNG raw file format.
+- [Apply LUT to Photo (Lookbase)](https://lookbase.app/tools/apply-lut-to-photo/) - Free browser tool that previews a .cube LUT on your own photo and saves the graded JPEG. Files are not uploaded.
 - [Aura Film Negative Converter](https://aurafilm.dev/en/negative-converter/) - Free browser tool that converts scanned color and B&W film negatives (RAW/DNG/TIFF/JPEG) into positives. Runs locally in the browser; files are never uploaded, no signup.
 - [BitMatch](https://bitmatchapp.github.io/) - Free, open-source Mac app that copies RAW files, JPEGs and the rest of a camera card to multiple drives, then reads each copy back to verify it against the original. Also available for iPhone and iPad as a TestFlight alpha.
 - [Cambler](https://cambler.app/) - iOS and Android camera simulation app with 39 classic CCD digicam, film, instant, tape camcorder, and early phone bodies (1972-2018) and 5 prime lenses (21-90mm), 100% on-device processing with no account wall, and a free download with a 7-day trial (optional $2.99/mo Pro).
