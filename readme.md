@@ -287,6 +287,7 @@ Fast content for you to learn
 - [HOW TO DO - brunnokawagoe](https://www.instagram.com/brunnokawagoe/guide/how-to-do/18015623350328270) - Compilado de dicas, conteúdos de criação pra gente aprender juntos sobre fotografia e audiovisual.
 - [The Digicam](https://thedigicam.com) - Buying guide for older digital compact cameras: real sample photos for each model, a photo-based finder that suggests cameras by the look you like, and specs like sensor, memory card and battery for around 2,500 digicams.
 - [Pocket Colorist](https://colorist.legen.uk/) - Guides to why photos of snow, sunsets, food and faces come out wrong and how to fix them, with before/after comparisons from real unedited photos and steps for iPhone Photos and Lightroom.
+- [DurablePicks](https://durablepicks.com/carry/bifl-camera-backpacks-construction/) - Buying guide that ranks 5 camera backpacks by construction: seams, zippers, strap stitching and frame sheets, graded on what fails first after years of daily use.
 
 ## Contribute
 
