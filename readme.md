@@ -289,6 +289,7 @@ Fast content for you to learn
 - [The Digicam](https://thedigicam.com) - Buying guide for older digital compact cameras: real sample photos for each model, a photo-based finder that suggests cameras by the look you like, and specs like sensor, memory card and battery for around 2,500 digicams.
 - [Pocket Colorist](https://colorist.legen.uk/) - Guides to why photos of snow, sunsets, food and faces come out wrong and how to fix them, with before/after comparisons from real unedited photos and steps for iPhone Photos and Lightroom.
 - [DurablePicks](https://durablepicks.com/carry/bifl-camera-backpacks-construction/) - Buying guide that ranks 5 camera backpacks by construction: seams, zippers, strap stitching and frame sheets, graded on what fails first after years of daily use.
+- [Save My Disk: recover deleted camera photos](https://www.save-my-disk.com/en/blog/recover-deleted-camera-photos-canon-nikon-sony) - How to recover deleted or formatted Canon CR3, Nikon NEF and Sony ARW files from SD and CFexpress cards: free PhotoRec first, a comparison of recovery tools and realistic success rates by scenario.
 
 ## Contribute
 
