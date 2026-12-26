@@ -276,6 +276,7 @@ Useful software or links that help with certain problems
 - [Unblur Image](https://unblurimage.io/) - Online AI photo deblur tool for motion blur and missed focus; free daily 1K export with no sign-up, plus optional paid 2K/4K HD output.
 - [Astro exposure calculator (HueGauge)](https://www.huegauge.com/tools/photography-optics/astro-500-npf-rule) - Free browser tool that gives the longest shutter time before stars trail, using the NPF rule with the 500 rule next to it. No sign-up.
 - [Short-Form Safe-Zone & Framing Checker (SpokesX)](https://www.spokesx.com/tools/short-form-video-specs-checker) - Free browser tool for hybrid photo/video creators to preview 9:16, 4:5, 1:1, and 16:9 crop framing and TikTok, Reels, and Shorts UI overlay safe zones before exporting vertical reels or slideshows. No file upload or sign-up.
+- [Sunny 16 & Film Reciprocity Calculator (LetsFilm)](https://www.letsfilm.net/en/sunny-16/) - Free browser-based Sunny 16 exposure simulator and long-exposure reciprocity failure calculator covering 110 film stocks, with a built-in B-shutter timer and no sign-up.
 
 ## Recommendations
 
@@ -293,6 +294,7 @@ Fast content for you to learn
 - [DurablePicks](https://durablepicks.com/carry/bifl-camera-backpacks-construction/) - Buying guide that ranks 5 camera backpacks by construction: seams, zippers, strap stitching and frame sheets, graded on what fails first after years of daily use.
 - [Save My Disk: recover deleted camera photos](https://www.save-my-disk.com/en/blog/recover-deleted-camera-photos-canon-nikon-sony) - How to recover deleted or formatted Canon CR3, Nikon NEF and Sony ARW files from SD and CFexpress cards: free PhotoRec first, a comparison of recovery tools and realistic success rates by scenario.
 - [cv.cm Photography Tutorials](https://cv.cm/en/learn/photography/) - 34 free guides for cameras and phones: the exposure triangle, focal length, golden hour, posing, night and food photography, and straight-out-of-camera film looks for Fujifilm, Ricoh, Canon, Nikon and Sony. No sign-up.
+- [LetsFilm Analog Camera & Film Stock Atlas](https://www.letsfilm.net/en/film-library/) - Free reference archive of 110+ classic and discontinued silver-halide film stocks, 3,489 vintage film cameras, 100 head-to-head comparisons, and 22 analog photography guides paired with real community sample rolls. No sign-up.
 
 ## Contribute
 
