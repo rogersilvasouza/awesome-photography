@@ -259,6 +259,7 @@ Useful software or links that help with certain problems
 - [Pixels to Inches Converter](https://pixels-to-inches-converter.com/) - Free browser calculator that converts pixels to inches, centimetres and millimetres at a chosen PPI, turns a print size back into pixels, and lists the pixel sizes for common print formats. No sign-up.
 - [PixLasso](https://pixlasso.com) - Browser extension for Chrome and Edge that saves the images on a page at the largest size it can find, in one ZIP, and converts WebP to JPG or PNG. Free up to 30 images per batch.
 - [Remove.bg](https://www.remove.bg/) - Remove Image Background.
+- [Sift](https://dashaansinghvi.github.io/sift/) - Free, open-source Mac app for choosing photos and videos before editing. Shows each burst side by side; one key keeps the best frame, another drops the whole burst.
 - [ThumbsPhoto](https://thumbsphoto.com) - Free browser tool that removes photo backgrounds, resizes, compresses, crops and converts images. Photos stay on your device.
 - [Solar eclipse of 2 August 2027](https://sternzeichenrechner.de/sonnenfinsternis-2027) - Start, maximum, end and coverage of the partial eclipse for 60 towns in Germany, Austria and Switzerland, with safety notes and a CSV file. Page in German, no sign-up.
 - [TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover) - Remove image backgrounds fully in the browser, no signup, photos never uploaded.
