@@ -258,6 +258,7 @@ Useful software or links that help with certain problems
 - [Print Size Check](https://kit.chcbz.net/print-size-check/) - Free browser tool that compares effective PPI, centered crop and borders for a photo at standard print sizes or a custom mat opening. No image upload or sign-up.
 - [Pixels to Inches Converter](https://pixels-to-inches-converter.com/) - Free browser calculator that converts pixels to inches, centimetres and millimetres at a chosen PPI, turns a print size back into pixels, and lists the pixel sizes for common print formats. No sign-up.
 - [PixLasso](https://pixlasso.com) - Browser extension for Chrome and Edge that saves the images on a page at the largest size it can find, in one ZIP, and converts WebP to JPG or PNG. Free up to 30 images per batch.
+- [Refto](https://refto.one/) - Mac app that keeps reference photos, videos and web pages in one library and finds them by what they show or by a similar picture. Paid after a 15-day trial, in beta, Apple silicon only.
 - [Remove.bg](https://www.remove.bg/) - Remove Image Background.
 - [ThumbsPhoto](https://thumbsphoto.com) - Free browser tool that removes photo backgrounds, resizes, compresses, crops and converts images. Photos stay on your device.
 - [Solar eclipse of 2 August 2027](https://sternzeichenrechner.de/sonnenfinsternis-2027) - Start, maximum, end and coverage of the partial eclipse for 60 towns in Germany, Austria and Switzerland, with safety notes and a CSV file. Page in German, no sign-up.
