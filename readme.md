@@ -256,10 +256,14 @@ Useful software or links that help with certain problems
 - [Mixkit](https://mixkit.co) - High-quality stock videos that are completely free..
 - [Photography calculators (CAPTD)](https://www.captd.app/tools) - Free browser tools for photographers: depth of field, hyperfocal distance, ND filter exposure, golden hour and Milky Way planning. No sign-up.
 - [PickLedger](https://pankov-d.github.io/offline-helpers/picks/) - Match a client's JPEG filenames to local RAW files and flag missing or duplicate matches. One list is free in the browser without uploads or sign-up. An optional paid version compares multiple lists.
+- [Speed booster calculator (LensMath)](https://speedboostercalculator.com/) - Free browser calculator for speed boosters (focal reducers): effective aperture, focal length, full-frame equivalents and stops gained.
 - [Print Size Check](https://kit.chcbz.net/print-size-check/) - Free browser tool that compares effective PPI, centered crop and borders for a photo at standard print sizes or a custom mat opening. No image upload or sign-up.
 - [Pixels to Inches Converter](https://pixels-to-inches-converter.com/) - Free browser calculator that converts pixels to inches, centimetres and millimetres at a chosen PPI, turns a print size back into pixels, and lists the pixel sizes for common print formats. No sign-up.
 - [PixLasso](https://pixlasso.com) - Browser extension for Chrome and Edge that saves the images on a page at the largest size it can find, in one ZIP, and converts WebP to JPG or PNG. Free up to 30 images per batch.
+- [Refto](https://refto.one/) - Mac app that keeps reference photos, videos and web pages in one library and finds them by what they show or by a similar picture. Paid after a 15-day trial, in beta, Apple silicon only.
 - [Remove.bg](https://www.remove.bg/) - Remove Image Background.
+- [Sift](https://dashaansinghvi.github.io/sift/) - Free, open-source Mac app for choosing photos and videos before editing. Shows each burst side by side; one key keeps the best frame, another drops the whole burst.
+- [shutter-count](https://github.com/shenjiayi692-maker/shutter-count) - Free, open-source JavaScript library that reads a camera's shutter count from one original JPG or RAW file (Nikon, Sony, Pentax, Fujifilm, Canon EOS R). A port of ExifTool's logic, checked against ExifTool on 73 real files; runs in the browser, so photos are not uploaded.
 - [ThumbsPhoto](https://thumbsphoto.com) - Free browser tool that removes photo backgrounds, resizes, compresses, crops and converts images. Photos stay on your device.
 - [Solar eclipse of 2 August 2027](https://sternzeichenrechner.de/sonnenfinsternis-2027) - Start, maximum, end and coverage of the partial eclipse for 60 towns in Germany, Austria and Switzerland, with safety notes and a CSV file. Page in German, no sign-up.
 - [TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover) - Remove image backgrounds fully in the browser, no signup, photos never uploaded.
@@ -268,6 +272,7 @@ Useful software or links that help with certain problems
 - [Pexels](https://www.pexels.com/) - The best free stock photos & videos shared by talented creators.
 - [Prisma](https://prisma-ai.com/) - AI that turns your photos into artwork in seconds.
 - [Unsplash](https://unsplash.com/images) - 1,000,000+ Free Images.
+- [Velour Vintage Photo Filter](https://velourcam.com/tools/vintage-photo-filter) - Free browser tool that applies film, Polaroid, faded 70s, Y2K digicam and VHS looks with grain and a date stamp. Photos stay on your device; no sign-up.
 - [VideoToLive](https://videotolive.app) - Free browser tool that converts video to iPhone Live Photos and Android Motion Photos locally, with no upload or watermark.
 - [Smart Upscaler](https://icons8.com/upscaler) - Use ML to improve and enlarge images for free.
 - [Lets Enhance IO](https://letsenhance.io) - Powerful AI to increase image resolution without quality loss.
