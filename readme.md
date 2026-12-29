@@ -261,6 +261,7 @@ Useful software or links that help with certain problems
 - [PixLasso](https://pixlasso.com) - Browser extension for Chrome and Edge that saves the images on a page at the largest size it can find, in one ZIP, and converts WebP to JPG or PNG. Free up to 30 images per batch.
 - [Refto](https://refto.one/) - Mac app that keeps reference photos, videos and web pages in one library and finds them by what they show or by a similar picture. Paid after a 15-day trial, in beta, Apple silicon only.
 - [Remove.bg](https://www.remove.bg/) - Remove Image Background.
+- [shutter-count](https://github.com/shenjiayi692-maker/shutter-count) - Free, open-source JavaScript library that reads a camera's shutter count from one original JPG or RAW file (Nikon, Sony, Pentax, Fujifilm, Canon EOS R). A port of ExifTool's logic, checked against ExifTool on 73 real files; runs in the browser, so photos are not uploaded.
 - [ThumbsPhoto](https://thumbsphoto.com) - Free browser tool that removes photo backgrounds, resizes, compresses, crops and converts images. Photos stay on your device.
 - [Solar eclipse of 2 August 2027](https://sternzeichenrechner.de/sonnenfinsternis-2027) - Start, maximum, end and coverage of the partial eclipse for 60 towns in Germany, Austria and Switzerland, with safety notes and a CSV file. Page in German, no sign-up.
 - [TinyTools Background Remover](https://tomaserben.com/free-tools/image-background-remover) - Remove image backgrounds fully in the browser, no signup, photos never uploaded.
