@@ -282,6 +282,7 @@ Useful software or links that help with certain problems
 - [Unblur Image](https://unblurimage.io/) - Online AI photo deblur tool for motion blur and missed focus; free daily 1K export with no sign-up, plus optional paid 2K/4K HD output.
 - [Astro exposure calculator (HueGauge)](https://www.huegauge.com/tools/photography-optics/astro-500-npf-rule) - Free browser tool that gives the longest shutter time before stars trail, using the NPF rule with the 500 rule next to it. No sign-up.
 - [Short-Form Safe-Zone & Framing Checker (SpokesX)](https://www.spokesx.com/tools/short-form-video-specs-checker) - Free browser tool for hybrid photo/video creators to preview 9:16, 4:5, 1:1, and 16:9 crop framing and TikTok, Reels, and Shorts UI overlay safe zones before exporting vertical reels or slideshows. No file upload or sign-up.
+- [Portrait camera simulator (cv.cm)](https://cv.cm/en/portrait-sim/) - Free browser simulator for practicing aperture, shutter speed, ISO, focal length and filters on simulated portrait sitters, with JPEG or PNG export. No photo upload or sign-up.
 
 ## Recommendations
 
