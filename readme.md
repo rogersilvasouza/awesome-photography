@@ -269,6 +269,7 @@ Useful software or links that help with certain problems
 - [Pexels](https://www.pexels.com/) - The best free stock photos & videos shared by talented creators.
 - [Prisma](https://prisma-ai.com/) - AI that turns your photos into artwork in seconds.
 - [Unsplash](https://unsplash.com/images) - 1,000,000+ Free Images.
+- [Velour Vintage Photo Filter](https://velourcam.com/tools/vintage-photo-filter) - Free browser tool that applies film, Polaroid, faded 70s, Y2K digicam and VHS looks with grain and a date stamp. Photos stay on your device; no sign-up.
 - [VideoToLive](https://videotolive.app) - Free browser tool that converts video to iPhone Live Photos and Android Motion Photos locally, with no upload or watermark.
 - [Smart Upscaler](https://icons8.com/upscaler) - Use ML to improve and enlarge images for free.
 - [Lets Enhance IO](https://letsenhance.io) - Powerful AI to increase image resolution without quality loss.
