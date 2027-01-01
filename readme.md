@@ -284,6 +284,7 @@ Useful software or links that help with certain problems
 - [Short-Form Safe-Zone & Framing Checker (SpokesX)](https://www.spokesx.com/tools/short-form-video-specs-checker) - Free browser tool for hybrid photo/video creators to preview 9:16, 4:5, 1:1, and 16:9 crop framing and TikTok, Reels, and Shorts UI overlay safe zones before exporting vertical reels or slideshows. No file upload or sign-up.
 - [Portrait camera simulator (cv.cm)](https://cv.cm/en/portrait-sim/) - Free browser simulator for practicing aperture, shutter speed, ISO, focal length and filters on simulated portrait sitters, with JPEG or PNG export. No photo upload or sign-up.
 - [WOBverse](https://wobverse.com/en/) - Free browser photo editor and animator that processes photos on-device without uploads or sign-up. Includes 59 color styles, `.cube`/`.3dl` LUT import, horizon/perspective correction, object removal, background cutout, upscaling up to 4096 px, and black-and-white colorization.
+- [Card Lifeboat](https://cardlifeboat.com/) - Recover deleted photos and videos from SD cards and USB sticks, with previews. A Mac reads the card itself; Windows scans a card image file only. Scanning, previews and 10 saved files are free; more is one payment, no subscription.
 
 ## Recommendations
 
